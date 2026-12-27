@@ -1,0 +1,7 @@
+build/
+models/*.bin
+models/*.json
+*.o
+gpt2
+test_gpt2
+__pycache__/
